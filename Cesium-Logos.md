@@ -1,0 +1,1 @@
+The logos moved [here](https://cesium.com/logos/).

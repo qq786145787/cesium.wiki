@@ -1,0 +1,1 @@
+Moved to https://github.com/AnalyticalGraphicsInc/czml-writer/wiki/CZML-Guide.
